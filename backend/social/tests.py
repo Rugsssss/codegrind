@@ -319,7 +319,7 @@ class SocialApiTests(TestCase):
         )
 
         response = self.client.get(
-            "/api/social/users/?search=ami"
+            "/api/social/users/?search=ala"
         )
 
         self.assertEqual(
@@ -353,7 +353,7 @@ class SocialApiTests(TestCase):
         )
 
         response = self.client.get(
-            "/api/social/users/?search=kar"
+            "/api/social/users/?search=kyl"
         )
 
         self.assertEqual(
