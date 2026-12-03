@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Python virtual environments
+.venv/
+backend/.venv/
+
+# Django
+db.sqlite3
+backend/db.sqlite3
+*.log
+media/
+staticfiles/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Local authentication/session files
+cookies.txt
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDEs
+.vscode/
+.idea/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/

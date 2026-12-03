@@ -1,0 +1,74 @@
+from django.urls import path
+
+from .views import (
+    CsrfView,
+    CurrentUserView,
+    MfaDisableView,
+    MfaEnableView,
+    MfaSetupView,
+    MfaStatusView,
+    MfaVerifyLoginView,
+    OnboardingOptionsView,
+    UserLoginView,
+    UserLogoutView,
+    UserRegistrationView,
+)
+
+
+urlpatterns = [
+    path(
+        "csrf/",
+        CsrfView.as_view(),
+        name="csrf",
+    ),
+    path(
+        "register/",
+        UserRegistrationView.as_view(),
+        name="register",
+    ),
+    path(
+        "login/",
+        UserLoginView.as_view(),
+        name="login",
+    ),
+    path(
+        "logout/",
+        UserLogoutView.as_view(),
+        name="logout",
+    ),
+    path(
+        "me/",
+        CurrentUserView.as_view(),
+        name="current-user",
+    ),
+    path(
+        "onboarding-options/",
+        OnboardingOptionsView.as_view(),
+        name="onboarding-options",
+    ),
+    path(
+        "mfa/status/",
+        MfaStatusView.as_view(),
+        name="mfa-status",
+    ),
+    path(
+        "mfa/setup/",
+        MfaSetupView.as_view(),
+        name="mfa-setup",
+    ),
+    path(
+        "mfa/enable/",
+        MfaEnableView.as_view(),
+        name="mfa-enable",
+    ),
+    path(
+        "mfa/disable/",
+        MfaDisableView.as_view(),
+        name="mfa-disable",
+    ),
+    path(
+        "mfa/verify-login/",
+        MfaVerifyLoginView.as_view(),
+        name="mfa-verify-login",
+    ),
+]
